@@ -1,0 +1,64 @@
+# Nmap 7.98 scan initiated Thu Nov 13 14:12:22 2025 as: nmap -sS -oN scan_results.txt 192.168.1.0/24
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+Nmap scan report for 192.168.1.x
+Host is up (0.0047s latency).
+All 1000 scanned ports on 192.168.x.x are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: EA:39:25:BB:99:xx (Unknown)
+
+Nmap scan report for 192.168.x.x
+Host is up (0.048s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+1935/tcp  open  rtmp
+49152/tcp open  unknown
+MAC Address: 5C:BA:EF:7D:7A:xx (Chongqing Fugui Electronics)
+
+Nmap scan report for 192.168.x.xx
+Host is up (0.044s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+62078/tcp open  iphone-sync
+MAC Address: 1A:64:0D:02:EE:xx (Unknown)
+
+Nmap scan report for 192.168.x.xx
+Host is up (0.080s latency).
+All 1000 scanned ports on 192.168.x.xx are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 42:56:92:8E:xx:xx (Unknown)
+
+Nmap scan report for dsldevice.lan (192.168.x.xxx)
+Host is up (0.0040s latency).
+Not shown: 983 filtered tcp ports (no-response)
+PORT      STATE  SERVICE
+22/tcp    open   ssh
+80/tcp    open   http
+443/tcp   open   https
+445/tcp   closed microsoft-ds
+631/tcp   closed ipp
+8008/tcp  closed http
+8099/tcp  open   unknown
+49152/tcp closed unknown
+49153/tcp closed unknown
+49154/tcp closed unknown
+49155/tcp closed unknown
+49156/tcp closed unknown
+49157/tcp closed unknown
+49158/tcp closed unknown
+49159/tcp closed unknown
+49161/tcp closed unknown
+49163/tcp closed unknown
+MAC Address: D8:B0:20:EE:xx:xx (Taicang T&W Electronics)
+
+Nmap scan report for 192.168.x.xx
+Host is up (0.000011s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
+
+# Nmap done at Thu Nov 13 14:15:47 2025 -- 256 IP addresses (6 hosts up) scanned in 205.58 seconds
